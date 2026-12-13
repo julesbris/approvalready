@@ -1246,3 +1246,15 @@ Remote-work journey planning is a separate module (`apps/api/app/modules/remotes
 | Privacy | Kept with the messages when a closed account's workspace is deleted, like the rest of a referral partners received. |
 | Web | `Messages.tsx`: "Attach a file (optional)" on both sides; the file shows under its message, as a link once checked and "Checking for viruses" until then (the page re-checks every two seconds for a minute). |
 | Tests | `tests/test_messages.py`: both sides send and download, other partners and customers get 404, infected file quarantined, file types checked, trigger, scanner outage then ERROR, stalled scans found. Web: `Messages.test.tsx`. |
+
+## Guide topics: the same approval in every state
+
+35 more approval guides (granny flats, sheds/patios/decks/fences and owner builder permits in all
+8 states; short-term rental rules in QLD/NSW/VIC/WA/TAS; rental minimum standards in
+NSW/VIC/WA/SA/TAS/ACT) sit in `approval_guides.json` like the rest, with their public pages from
+`public_paths.json`. `apps/web/src/lib/guideTopics.ts` groups guides by kind into topics
+(granny flats, rental bonds, liquor licences...). Each topic has a page at
+`/guides/topics/<slug>` (a cost/time table across states, each state's answer and a link to its
+guide, CollectionPage/ItemList JSON-LD), `/guides/topics` lists them, every guide page links to
+the same approval in the other states, and the sitemap lists all of it. A static `topics`
+folder wins over the `[slug]` state route. A test fails if a topic names a kind with no guide.

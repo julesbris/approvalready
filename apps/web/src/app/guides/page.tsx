@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { PublicShell } from "@/components/public/PublicShell";
+import { GUIDE_TOPICS, topicPath } from "@/lib/guideTopics";
 import { GUIDES } from "@/lib/guides";
 import { GUIDE_STATES, PUBLIC_GUIDES, SCENARIOS } from "@/lib/publicGuides";
 
@@ -44,6 +45,19 @@ export default function GuidesPage() {
           </ul>
           <p className="muted">
             Covers {SCENARIOS.map((s) => s.name.toLowerCase()).join(", ")}.
+          </p>
+        </section>
+        <section className="guide-group" aria-labelledby="by-topic">
+          <h2 id="by-topic">Compare an approval across every state</h2>
+          <ul className="guide-jump">
+            {GUIDE_TOPICS.map((t) => (
+              <li key={t.slug}>
+                <Link href={topicPath(t)}>{t.name}</Link>
+              </li>
+            ))}
+          </ul>
+          <p className="muted">
+            <Link href="/guides/topics">See all topics</Link>
           </p>
         </section>
         <h2 className="guide-group-title" id="explainers">

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FinanceCallout } from "@/components/finance/FinanceCallout";
 import { FormLinks, FormList, FormText } from "@/components/guidance/FormText";
 import { phoneHref } from "@/lib/approvalGuides";
+import { otherStates, topicPath, topicsOf } from "@/lib/guideTopics";
 import {
   CARD_SIZES,
   cardAlt,
@@ -34,7 +35,10 @@ export function PublicGuideArticle({ guide }: { guide: PublicGuide }) {
   const vertical = guide.verticals[0] ?? "PLANNING";
   const topic = scenario(vertical);
   const faqs = guideFaqs(guide);
-  const related = relatedGuides(guide);
+  const elsewhere = otherStates(guide);
+  const topics = topicsOf(guide);
+  const shown = new Set(elsewhere.map((g) => g.kind));
+  const related = relatedGuides(guide).filter((g) => !shown.has(g.kind));
   const checked = formatDate(guide.checked_on);
   return (
     <article className="public-guide" aria-labelledby="guide-title">
@@ -313,6 +317,26 @@ export function PublicGuideArticle({ guide }: { guide: PublicGuide }) {
           official page before you apply or pay.
         </p>
       </section>
+
+      {elsewhere.length > 0 ? (
+        <section aria-labelledby="other-states">
+          <h2 id="other-states">The same approval in other states</h2>
+          <ul className="guide-jump">
+            {elsewhere.map((g) => (
+              <li key={g.kind}>
+                <Link href={g.path} title={g.title}>
+                  {g.state.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          {topics.map((t) => (
+            <p key={t.slug}>
+              <Link href={topicPath(t)}>Compare {t.name.toLowerCase()} in every state</Link>
+            </p>
+          ))}
+        </section>
+      ) : null}
 
       {related.length > 0 ? (
         <section aria-labelledby="related">

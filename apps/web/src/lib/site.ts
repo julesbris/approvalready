@@ -4,6 +4,7 @@
  * request's host is used.
  */
 import { GUIDES } from "@/lib/guides";
+import { GUIDE_TOPICS, topicGuides, topicPath } from "@/lib/guideTopics";
 import { GUIDE_STATES, PUBLIC_GUIDES } from "@/lib/publicGuides";
 
 export function siteUrl(configured: string | undefined, host: string | null): string {
@@ -49,6 +50,11 @@ export function sitemapEntries(): SitemapEntry[] {
             ),
           })),
           ...PUBLIC_GUIDES.map((g) => ({ path: g.path, lastModified: g.checked_on })),
+          { path: "/guides/topics", lastModified: latest(PUBLIC_GUIDES.map((g) => g.checked_on)) },
+          ...GUIDE_TOPICS.map((t) => ({
+            path: topicPath(t),
+            lastModified: latest(topicGuides(t).map((g) => g.checked_on)),
+          })),
         ]
       : []),
     { path: "/finance" },
