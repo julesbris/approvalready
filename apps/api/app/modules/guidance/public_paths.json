@@ -619,6 +619,42 @@
       "path": "/guides/act/payroll-tax-registration"
     },
     {
+      "kind": "NSW_RENTAL_MINIMUM_STANDARDS",
+      "state": "nsw",
+      "slug": "rental-minimum-standards",
+      "path": "/guides/nsw/rental-minimum-standards"
+    },
+    {
+      "kind": "SA_RENTAL_MINIMUM_STANDARDS",
+      "state": "sa",
+      "slug": "rental-minimum-standards",
+      "path": "/guides/sa/rental-minimum-standards"
+    },
+    {
+      "kind": "TAS_RENTAL_MINIMUM_STANDARDS",
+      "state": "tas",
+      "slug": "rental-minimum-standards",
+      "path": "/guides/tas/rental-minimum-standards"
+    },
+    {
+      "kind": "VIC_RENTAL_MINIMUM_STANDARDS",
+      "state": "vic",
+      "slug": "rental-minimum-standards",
+      "path": "/guides/vic/rental-minimum-standards"
+    },
+    {
+      "kind": "WA_RENTAL_MINIMUM_STANDARDS",
+      "state": "wa",
+      "slug": "rental-minimum-standards",
+      "path": "/guides/wa/rental-minimum-standards"
+    },
+    {
+      "kind": "ACT_RENTAL_MINIMUM_STANDARDS",
+      "state": "act",
+      "slug": "rental-minimum-standards",
+      "path": "/guides/act/rental-minimum-standards"
+    },
+    {
       "kind": "TAS_SALE_DISCLOSURE",
       "state": "tas",
       "slug": "sale-disclosure",
@@ -725,6 +761,36 @@
       "state": "act",
       "slug": "education-care-service-approval",
       "path": "/guides/act/education-care-service-approval"
+    },
+    {
+      "kind": "NSW_SHORT_TERM_RENTAL",
+      "state": "nsw",
+      "slug": "short-term-rental",
+      "path": "/guides/nsw/short-term-rental"
+    },
+    {
+      "kind": "QLD_SHORT_TERM_RENTAL",
+      "state": "qld",
+      "slug": "short-term-rental",
+      "path": "/guides/qld/short-term-rental"
+    },
+    {
+      "kind": "TAS_SHORT_TERM_RENTAL",
+      "state": "tas",
+      "slug": "short-term-rental",
+      "path": "/guides/tas/short-term-rental"
+    },
+    {
+      "kind": "VIC_SHORT_TERM_RENTAL",
+      "state": "vic",
+      "slug": "short-term-rental",
+      "path": "/guides/vic/short-term-rental"
+    },
+    {
+      "kind": "WA_SHORT_TERM_RENTAL",
+      "state": "wa",
+      "slug": "short-term-rental",
+      "path": "/guides/wa/short-term-rental"
     },
     {
       "kind": "NT_POOL_COMPLIANCE_CERTIFICATE",
@@ -1027,6 +1093,54 @@
       "path": "/guides/australia/export-grants"
     },
     {
+      "kind": "VIC_SHED_PATIO_DECK",
+      "state": "vic",
+      "slug": "shed-patio-deck",
+      "path": "/guides/vic/shed-patio-deck"
+    },
+    {
+      "kind": "NT_SHED_PATIO_DECK",
+      "state": "nt",
+      "slug": "shed-patio-deck",
+      "path": "/guides/nt/shed-patio-deck"
+    },
+    {
+      "kind": "ACT_SHED_PATIO_DECK",
+      "state": "act",
+      "slug": "shed-patio-deck",
+      "path": "/guides/act/shed-patio-deck"
+    },
+    {
+      "kind": "NSW_SHED_PATIO_DECK",
+      "state": "nsw",
+      "slug": "shed-patio-deck",
+      "path": "/guides/nsw/shed-patio-deck"
+    },
+    {
+      "kind": "QLD_SHED_PATIO_DECK",
+      "state": "qld",
+      "slug": "shed-patio-deck",
+      "path": "/guides/qld/shed-patio-deck"
+    },
+    {
+      "kind": "TAS_SHED_PATIO_DECK",
+      "state": "tas",
+      "slug": "shed-patio-deck",
+      "path": "/guides/tas/shed-patio-deck"
+    },
+    {
+      "kind": "WA_SHED_PATIO_DECK",
+      "state": "wa",
+      "slug": "shed-patio-deck",
+      "path": "/guides/wa/shed-patio-deck"
+    },
+    {
+      "kind": "SA_SHED_PATIO_DECK",
+      "state": "sa",
+      "slug": "shed-patio-deck",
+      "path": "/guides/sa/shed-patio-deck"
+    },
+    {
       "kind": "SA_VESSEL_REGISTRATION",
       "state": "sa",
       "slug": "vessel-registration",
@@ -1055,6 +1169,54 @@
       "state": "qld",
       "slug": "boat-registration",
       "path": "/guides/qld/boat-registration"
+    },
+    {
+      "kind": "SA_GRANNY_FLAT",
+      "state": "sa",
+      "slug": "granny-flat",
+      "path": "/guides/sa/granny-flat"
+    },
+    {
+      "kind": "TAS_GRANNY_FLAT",
+      "state": "tas",
+      "slug": "granny-flat",
+      "path": "/guides/tas/granny-flat"
+    },
+    {
+      "kind": "WA_GRANNY_FLAT",
+      "state": "wa",
+      "slug": "granny-flat",
+      "path": "/guides/wa/granny-flat"
+    },
+    {
+      "kind": "NT_GRANNY_FLAT",
+      "state": "nt",
+      "slug": "granny-flat",
+      "path": "/guides/nt/granny-flat"
+    },
+    {
+      "kind": "NSW_GRANNY_FLAT",
+      "state": "nsw",
+      "slug": "granny-flat",
+      "path": "/guides/nsw/granny-flat"
+    },
+    {
+      "kind": "QLD_GRANNY_FLAT",
+      "state": "qld",
+      "slug": "granny-flat",
+      "path": "/guides/qld/granny-flat"
+    },
+    {
+      "kind": "ACT_GRANNY_FLAT",
+      "state": "act",
+      "slug": "granny-flat",
+      "path": "/guides/act/granny-flat"
+    },
+    {
+      "kind": "VIC_GRANNY_FLAT",
+      "state": "vic",
+      "slug": "granny-flat",
+      "path": "/guides/vic/granny-flat"
     },
     {
       "kind": "NSW_BOAT_LICENCE",
@@ -1259,6 +1421,54 @@
       "state": "tas",
       "slug": "plumbing-permit",
       "path": "/guides/tas/plumbing-permit"
+    },
+    {
+      "kind": "NT_OWNER_BUILDER",
+      "state": "nt",
+      "slug": "owner-builder",
+      "path": "/guides/nt/owner-builder"
+    },
+    {
+      "kind": "SA_OWNER_BUILDER",
+      "state": "sa",
+      "slug": "owner-builder",
+      "path": "/guides/sa/owner-builder"
+    },
+    {
+      "kind": "QLD_OWNER_BUILDER",
+      "state": "qld",
+      "slug": "owner-builder",
+      "path": "/guides/qld/owner-builder"
+    },
+    {
+      "kind": "TAS_OWNER_BUILDER",
+      "state": "tas",
+      "slug": "owner-builder",
+      "path": "/guides/tas/owner-builder"
+    },
+    {
+      "kind": "WA_OWNER_BUILDER",
+      "state": "wa",
+      "slug": "owner-builder",
+      "path": "/guides/wa/owner-builder"
+    },
+    {
+      "kind": "VIC_OWNER_BUILDER",
+      "state": "vic",
+      "slug": "owner-builder",
+      "path": "/guides/vic/owner-builder"
+    },
+    {
+      "kind": "ACT_OWNER_BUILDER",
+      "state": "act",
+      "slug": "owner-builder",
+      "path": "/guides/act/owner-builder"
+    },
+    {
+      "kind": "NSW_OWNER_BUILDER",
+      "state": "nsw",
+      "slug": "owner-builder",
+      "path": "/guides/nsw/owner-builder"
     },
     {
       "kind": "NSW_CONSTRUCTION_CERTIFICATE",
